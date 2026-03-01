@@ -32,4 +32,14 @@ public class LibraryRepository {
         }
         return null;
     }
+
+    public String deleteById(int id) {
+        boolean removed = list.removeIf(book -> book.getId() == id);
+
+        if (removed) {
+            return "Deleted";
+        } else {
+            return "Book Not Found";
+        }
+    }
 }

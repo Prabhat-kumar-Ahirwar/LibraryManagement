@@ -26,4 +26,8 @@ public class LibraryController {
     public Books getById(@PathVariable int id){
         return libraryService.getById(id);
     }
+    @DeleteMapping("{id}")
+    public String deleteByid(@PathVariable int id){
+        return libraryService.deleteById(id);
+    }
 }

@@ -24,4 +24,8 @@ public class LibraryService {
     public Books getById(int id){
         return libraryRepository.getById(id);
     }
+
+    public String deleteById(int id) {
+        return libraryRepository.deleteById(id);
+    }
 }
